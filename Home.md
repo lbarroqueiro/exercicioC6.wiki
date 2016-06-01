@@ -1,0 +1,3 @@
+Welcome to the exercicioC6 wiki!
+entrar com as informações a respeito de compra e venda de açoes, incluí-los numa lista e mostrar a soma das açoes , considerando compra débito e venda como  crédito
+I write this C program to simulate sell and buy of stocks , the user will input information about quantity, price and operation (c to buy and v to sell) . In the end the program will summarize the values.  
